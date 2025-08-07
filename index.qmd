@@ -1,0 +1,13 @@
+---
+title: "SIVCA: Sistema Integral de Vigilancia de Calidad del aire"
+toc: false
+---
+
+
+# Mapas de material particulado $2.5\micro m$ 2024
+
+::: {.column-screen}
+<iframe src="https://frzambra.shinyapps.io/sivca/" style="width:100%; height:900px;">
+</iframe>
+:::
+

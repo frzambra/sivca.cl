@@ -1,0 +1,11 @@
+library(rnaturalearth)
+
+chl_reg <- ne_states('chile',returnclass = 'sf')
+bb <- st_bbox(chl_reg)
+bb[1] <- -77
+chl_reg <- chl_reg |> st_crop(bb)
+
+chl_reg <- chl_reg |> 
+  select(gn_name)
+chl_reg[10,]$gn_name <- 'Región de Ñuble'
+write_rds(chl_reg,'data/procesada/geo_regiones_chile.rds')
